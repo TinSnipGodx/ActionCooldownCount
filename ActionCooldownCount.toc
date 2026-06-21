@@ -1,0 +1,7 @@
+## Interface: 11200
+## Title: ActionCooldownCount
+## Notes: Shows a 1-decimal-place countdown number on action bar buttons (time until ready again). Scoped only to action bars, so it won't double up with other addons' own cooldown text. Built for unmodified WoW 1.12.1 servers such as Kronos.
+## Author: TinSnipGodx
+## Version: 1.0
+
+ActionCooldownCount.lua
